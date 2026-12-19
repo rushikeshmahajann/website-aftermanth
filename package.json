@@ -1,0 +1,23 @@
+{
+  "name": "aftermath-river",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.10"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/inbox.test.mjs",
+    "test:browser": "node tests/browser.cjs",
+    "build": "node build.mjs",
+    "dev": "node build.mjs --dev"
+  },
+  "devDependencies": {
+    "playwright": "^1.55.0",
+    "esbuild": "0.28.2"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
